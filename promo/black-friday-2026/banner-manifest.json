@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T08:10:05+00:00",
+  "updatedAt": "2026-12-03T00:10:06+00:00",
   "integrationStatus": "requires_banner_renderer_support",
   "promotions": [
     {
@@ -538,7 +538,7 @@
       "isActive": true,
       "isAmazonPaid": false,
       "ageRating": 7,
-      "priority": 140,
+      "priority": 105,
       "amazonStoreURL": "",
       "googlePlayURL": "https://play.google.com/store/apps/details?id=com.ExtrudeGaming.KartVSFormulaGrandPrix.pro&referrer=utm_source%3Dstudio_crosspromo%26utm_medium%3Dhouse_ad%26utm_campaign%3Dbf2026-play-kart-vs-formula-pro",
       "iosAppStoreURL": "",
@@ -546,11 +546,11 @@
       "itchStoreURL": "",
       "picoStoreURL": "",
       "assets": {
-        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-kart-vs-formula-pro/sale/banner-320x50.jpg",
-        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-kart-vs-formula-pro/sale/banner-320x100.jpg",
-        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-kart-vs-formula-pro/sale/banner-728x90.jpg",
-        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-kart-vs-formula-pro/sale/banner-640x100.jpg",
-        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-kart-vs-formula-pro/sale/banner-1280x200.jpg"
+        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-kart-vs-formula-pro/standard/banner-320x50.jpg",
+        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-kart-vs-formula-pro/standard/banner-320x100.jpg",
+        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-kart-vs-formula-pro/standard/banner-728x90.jpg",
+        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-kart-vs-formula-pro/standard/banner-640x100.jpg",
+        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-kart-vs-formula-pro/standard/banner-1280x200.jpg"
       }
     },
     {
@@ -560,7 +560,7 @@
       "isActive": true,
       "isAmazonPaid": false,
       "ageRating": 13,
-      "priority": 140,
+      "priority": 105,
       "amazonStoreURL": "",
       "googlePlayURL": "https://play.google.com/store/apps/details?id=com.extrudegaming.nutsortvr.androidxr&referrer=utm_source%3Dstudio_crosspromo%26utm_medium%3Dhouse_ad%26utm_campaign%3Dbf2026-play-bolt-puzzle-workshop",
       "iosAppStoreURL": "",
@@ -568,11 +568,11 @@
       "itchStoreURL": "",
       "picoStoreURL": "",
       "assets": {
-        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-bolt-puzzle-workshop/sale/banner-320x50.jpg",
-        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-bolt-puzzle-workshop/sale/banner-320x100.jpg",
-        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-bolt-puzzle-workshop/sale/banner-728x90.jpg",
-        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-bolt-puzzle-workshop/sale/banner-640x100.jpg",
-        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-bolt-puzzle-workshop/sale/banner-1280x200.jpg"
+        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-bolt-puzzle-workshop/standard/banner-320x50.jpg",
+        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-bolt-puzzle-workshop/standard/banner-320x100.jpg",
+        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-bolt-puzzle-workshop/standard/banner-728x90.jpg",
+        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-bolt-puzzle-workshop/standard/banner-640x100.jpg",
+        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-bolt-puzzle-workshop/standard/banner-1280x200.jpg"
       }
     },
     {
@@ -604,7 +604,7 @@
       "isActive": true,
       "isAmazonPaid": false,
       "ageRating": 13,
-      "priority": 140,
+      "priority": 105,
       "amazonStoreURL": "",
       "googlePlayURL": "https://play.google.com/store/apps/details?id=com.extrudestudio.vistalyra&referrer=utm_source%3Dstudio_crosspromo%26utm_medium%3Dhouse_ad%26utm_campaign%3Dbf2026-play-vistalyra",
       "iosAppStoreURL": "",
@@ -612,11 +612,11 @@
       "itchStoreURL": "",
       "picoStoreURL": "",
       "assets": {
-        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-vistalyra/sale/banner-320x50.jpg",
-        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-vistalyra/sale/banner-320x100.jpg",
-        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-vistalyra/sale/banner-728x90.jpg",
-        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-vistalyra/sale/banner-640x100.jpg",
-        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-vistalyra/sale/banner-1280x200.jpg"
+        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-vistalyra/standard/banner-320x50.jpg",
+        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-vistalyra/standard/banner-320x100.jpg",
+        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-vistalyra/standard/banner-728x90.jpg",
+        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-vistalyra/standard/banner-640x100.jpg",
+        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-vistalyra/standard/banner-1280x200.jpg"
       }
     },
     {
@@ -626,7 +626,7 @@
       "isActive": true,
       "isAmazonPaid": false,
       "ageRating": 3,
-      "priority": 140,
+      "priority": 105,
       "amazonStoreURL": "",
       "googlePlayURL": "https://play.google.com/store/apps/details?id=com.extrude.studio.nutsort.pro&referrer=utm_source%3Dstudio_crosspromo%26utm_medium%3Dhouse_ad%26utm_campaign%3Dbf2026-play-nut-sort-pro",
       "iosAppStoreURL": "",
@@ -634,11 +634,11 @@
       "itchStoreURL": "",
       "picoStoreURL": "",
       "assets": {
-        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-nut-sort-pro/sale/banner-320x50.jpg",
-        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-nut-sort-pro/sale/banner-320x100.jpg",
-        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-nut-sort-pro/sale/banner-728x90.jpg",
-        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-nut-sort-pro/sale/banner-640x100.jpg",
-        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-nut-sort-pro/sale/banner-1280x200.jpg"
+        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-nut-sort-pro/standard/banner-320x50.jpg",
+        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-nut-sort-pro/standard/banner-320x100.jpg",
+        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-nut-sort-pro/standard/banner-728x90.jpg",
+        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-nut-sort-pro/standard/banner-640x100.jpg",
+        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-nut-sort-pro/standard/banner-1280x200.jpg"
       }
     },
     {
@@ -648,7 +648,7 @@
       "isActive": true,
       "isAmazonPaid": false,
       "ageRating": 3,
-      "priority": 140,
+      "priority": 105,
       "amazonStoreURL": "",
       "googlePlayURL": "https://play.google.com/store/apps/details?id=com.ExtrudeGaming.popIt3D.Pro&referrer=utm_source%3Dstudio_crosspromo%26utm_medium%3Dhouse_ad%26utm_campaign%3Dbf2026-play-tingle-toys-pro",
       "iosAppStoreURL": "",
@@ -656,11 +656,11 @@
       "itchStoreURL": "",
       "picoStoreURL": "",
       "assets": {
-        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-tingle-toys-pro/sale/banner-320x50.jpg",
-        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-tingle-toys-pro/sale/banner-320x100.jpg",
-        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-tingle-toys-pro/sale/banner-728x90.jpg",
-        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-tingle-toys-pro/sale/banner-640x100.jpg",
-        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-tingle-toys-pro/sale/banner-1280x200.jpg"
+        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-tingle-toys-pro/standard/banner-320x50.jpg",
+        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-tingle-toys-pro/standard/banner-320x100.jpg",
+        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-tingle-toys-pro/standard/banner-728x90.jpg",
+        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-tingle-toys-pro/standard/banner-640x100.jpg",
+        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-tingle-toys-pro/standard/banner-1280x200.jpg"
       }
     },
     {
@@ -670,7 +670,7 @@
       "isActive": true,
       "isAmazonPaid": false,
       "ageRating": 3,
-      "priority": 140,
+      "priority": 105,
       "amazonStoreURL": "",
       "googlePlayURL": "https://play.google.com/store/apps/details?id=com.extrudestudio.footballmasters.pro&referrer=utm_source%3Dstudio_crosspromo%26utm_medium%3Dhouse_ad%26utm_campaign%3Dbf2026-play-football-glory-pro",
       "iosAppStoreURL": "",
@@ -678,11 +678,11 @@
       "itchStoreURL": "",
       "picoStoreURL": "",
       "assets": {
-        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-football-glory-pro/sale/banner-320x50.jpg",
-        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-football-glory-pro/sale/banner-320x100.jpg",
-        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-football-glory-pro/sale/banner-728x90.jpg",
-        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-football-glory-pro/sale/banner-640x100.jpg",
-        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-football-glory-pro/sale/banner-1280x200.jpg"
+        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-football-glory-pro/standard/banner-320x50.jpg",
+        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-football-glory-pro/standard/banner-320x100.jpg",
+        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-football-glory-pro/standard/banner-728x90.jpg",
+        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-football-glory-pro/standard/banner-640x100.jpg",
+        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-football-glory-pro/standard/banner-1280x200.jpg"
       }
     },
     {
@@ -692,7 +692,7 @@
       "isActive": true,
       "isAmazonPaid": false,
       "ageRating": 13,
-      "priority": 140,
+      "priority": 105,
       "amazonStoreURL": "",
       "googlePlayURL": "https://play.google.com/store/apps/details?id=com.RaceStorm.jurassic.dino.robot.flying.dragon.transform.games.pro&referrer=utm_source%3Dstudio_crosspromo%26utm_medium%3Dhouse_ad%26utm_campaign%3Dbf2026-play-dragon-robot-pro",
       "iosAppStoreURL": "",
@@ -700,11 +700,11 @@
       "itchStoreURL": "",
       "picoStoreURL": "",
       "assets": {
-        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-dragon-robot-pro/sale/banner-320x50.jpg",
-        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-dragon-robot-pro/sale/banner-320x100.jpg",
-        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-dragon-robot-pro/sale/banner-728x90.jpg",
-        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-dragon-robot-pro/sale/banner-640x100.jpg",
-        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-dragon-robot-pro/sale/banner-1280x200.jpg"
+        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-dragon-robot-pro/standard/banner-320x50.jpg",
+        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-dragon-robot-pro/standard/banner-320x100.jpg",
+        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-dragon-robot-pro/standard/banner-728x90.jpg",
+        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-dragon-robot-pro/standard/banner-640x100.jpg",
+        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-dragon-robot-pro/standard/banner-1280x200.jpg"
       }
     },
     {
@@ -714,7 +714,7 @@
       "isActive": true,
       "isAmazonPaid": false,
       "ageRating": 3,
-      "priority": 140,
+      "priority": 105,
       "amazonStoreURL": "",
       "googlePlayURL": "https://play.google.com/store/apps/details?id=com.RaceStormStudio.IncredibleFootballStrike.pro&referrer=utm_source%3Dstudio_crosspromo%26utm_medium%3Dhouse_ad%26utm_campaign%3Dbf2026-play-football-league-26-pro",
       "iosAppStoreURL": "",
@@ -722,11 +722,11 @@
       "itchStoreURL": "",
       "picoStoreURL": "",
       "assets": {
-        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-football-league-26-pro/sale/banner-320x50.jpg",
-        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-football-league-26-pro/sale/banner-320x100.jpg",
-        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-football-league-26-pro/sale/banner-728x90.jpg",
-        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-football-league-26-pro/sale/banner-640x100.jpg",
-        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-football-league-26-pro/sale/banner-1280x200.jpg"
+        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-football-league-26-pro/standard/banner-320x50.jpg",
+        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-football-league-26-pro/standard/banner-320x100.jpg",
+        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-football-league-26-pro/standard/banner-728x90.jpg",
+        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-football-league-26-pro/standard/banner-640x100.jpg",
+        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-football-league-26-pro/standard/banner-1280x200.jpg"
       }
     },
     {
