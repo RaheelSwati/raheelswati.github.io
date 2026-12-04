@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T00:10:06+00:00",
+  "updatedAt": "2026-12-04T00:10:07+00:00",
   "integrationStatus": "requires_banner_renderer_support",
   "promotions": [
     {
@@ -10,7 +10,7 @@
       "isActive": true,
       "isAmazonPaid": true,
       "ageRating": 3,
-      "priority": 140,
+      "priority": 105,
       "amazonStoreURL": "amzn://apps/android?asin=B0HJGGGHSD",
       "googlePlayURL": "",
       "iosAppStoreURL": "",
@@ -18,11 +18,11 @@
       "itchStoreURL": "",
       "picoStoreURL": "",
       "assets": {
-        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-hexa-sort-pro/sale/banner-320x50.jpg",
-        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-hexa-sort-pro/sale/banner-320x100.jpg",
-        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-hexa-sort-pro/sale/banner-728x90.jpg",
-        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-hexa-sort-pro/sale/banner-640x100.jpg",
-        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-hexa-sort-pro/sale/banner-1280x200.jpg"
+        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-hexa-sort-pro/standard/banner-320x50.jpg",
+        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-hexa-sort-pro/standard/banner-320x100.jpg",
+        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-hexa-sort-pro/standard/banner-728x90.jpg",
+        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-hexa-sort-pro/standard/banner-640x100.jpg",
+        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-hexa-sort-pro/standard/banner-1280x200.jpg"
       }
     },
     {
@@ -32,7 +32,7 @@
       "isActive": true,
       "isAmazonPaid": true,
       "ageRating": 7,
-      "priority": 140,
+      "priority": 105,
       "amazonStoreURL": "amzn://apps/android?asin=B08WYHXZDL",
       "googlePlayURL": "",
       "iosAppStoreURL": "",
@@ -40,11 +40,11 @@
       "itchStoreURL": "",
       "picoStoreURL": "",
       "assets": {
-        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-rally-racing-pro/sale/banner-320x50.jpg",
-        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-rally-racing-pro/sale/banner-320x100.jpg",
-        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-rally-racing-pro/sale/banner-728x90.jpg",
-        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-rally-racing-pro/sale/banner-640x100.jpg",
-        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-rally-racing-pro/sale/banner-1280x200.jpg"
+        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-rally-racing-pro/standard/banner-320x50.jpg",
+        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-rally-racing-pro/standard/banner-320x100.jpg",
+        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-rally-racing-pro/standard/banner-728x90.jpg",
+        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-rally-racing-pro/standard/banner-640x100.jpg",
+        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-rally-racing-pro/standard/banner-1280x200.jpg"
       }
     },
     {
@@ -54,7 +54,7 @@
       "isActive": true,
       "isAmazonPaid": true,
       "ageRating": 13,
-      "priority": 140,
+      "priority": 105,
       "amazonStoreURL": "amzn://apps/android?asin=B08W4JLZ9Y",
       "googlePlayURL": "",
       "iosAppStoreURL": "",
@@ -62,11 +62,11 @@
       "itchStoreURL": "",
       "picoStoreURL": "",
       "assets": {
-        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-spider-two-pro/sale/banner-320x50.jpg",
-        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-spider-two-pro/sale/banner-320x100.jpg",
-        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-spider-two-pro/sale/banner-728x90.jpg",
-        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-spider-two-pro/sale/banner-640x100.jpg",
-        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-spider-two-pro/sale/banner-1280x200.jpg"
+        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-spider-two-pro/standard/banner-320x50.jpg",
+        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-spider-two-pro/standard/banner-320x100.jpg",
+        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-spider-two-pro/standard/banner-728x90.jpg",
+        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-spider-two-pro/standard/banner-640x100.jpg",
+        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-spider-two-pro/standard/banner-1280x200.jpg"
       }
     },
     {
@@ -76,7 +76,7 @@
       "isActive": true,
       "isAmazonPaid": true,
       "ageRating": 7,
-      "priority": 140,
+      "priority": 105,
       "amazonStoreURL": "amzn://apps/android?asin=B09C51CD1V",
       "googlePlayURL": "",
       "iosAppStoreURL": "",
@@ -84,11 +84,11 @@
       "itchStoreURL": "",
       "picoStoreURL": "",
       "assets": {
-        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-rich-man-runner/sale/banner-320x50.jpg",
-        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-rich-man-runner/sale/banner-320x100.jpg",
-        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-rich-man-runner/sale/banner-728x90.jpg",
-        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-rich-man-runner/sale/banner-640x100.jpg",
-        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-rich-man-runner/sale/banner-1280x200.jpg"
+        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-rich-man-runner/standard/banner-320x50.jpg",
+        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-rich-man-runner/standard/banner-320x100.jpg",
+        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-rich-man-runner/standard/banner-728x90.jpg",
+        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-rich-man-runner/standard/banner-640x100.jpg",
+        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-rich-man-runner/standard/banner-1280x200.jpg"
       }
     },
     {
@@ -98,7 +98,7 @@
       "isActive": true,
       "isAmazonPaid": true,
       "ageRating": 3,
-      "priority": 140,
+      "priority": 105,
       "amazonStoreURL": "amzn://apps/android?asin=B0GNT6VPSC",
       "googlePlayURL": "",
       "iosAppStoreURL": "",
@@ -106,11 +106,11 @@
       "itchStoreURL": "",
       "picoStoreURL": "",
       "assets": {
-        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-unscrew-jam-premium/sale/banner-320x50.jpg",
-        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-unscrew-jam-premium/sale/banner-320x100.jpg",
-        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-unscrew-jam-premium/sale/banner-728x90.jpg",
-        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-unscrew-jam-premium/sale/banner-640x100.jpg",
-        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-unscrew-jam-premium/sale/banner-1280x200.jpg"
+        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-unscrew-jam-premium/standard/banner-320x50.jpg",
+        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-unscrew-jam-premium/standard/banner-320x100.jpg",
+        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-unscrew-jam-premium/standard/banner-728x90.jpg",
+        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-unscrew-jam-premium/standard/banner-640x100.jpg",
+        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-unscrew-jam-premium/standard/banner-1280x200.jpg"
       }
     },
     {
@@ -120,7 +120,7 @@
       "isActive": true,
       "isAmazonPaid": true,
       "ageRating": 3,
-      "priority": 140,
+      "priority": 105,
       "amazonStoreURL": "amzn://apps/android?asin=B0HHFQLYNK",
       "googlePlayURL": "",
       "iosAppStoreURL": "",
@@ -128,11 +128,11 @@
       "itchStoreURL": "",
       "picoStoreURL": "",
       "assets": {
-        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-tingle-toys-pro/sale/banner-320x50.jpg",
-        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-tingle-toys-pro/sale/banner-320x100.jpg",
-        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-tingle-toys-pro/sale/banner-728x90.jpg",
-        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-tingle-toys-pro/sale/banner-640x100.jpg",
-        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-tingle-toys-pro/sale/banner-1280x200.jpg"
+        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-tingle-toys-pro/standard/banner-320x50.jpg",
+        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-tingle-toys-pro/standard/banner-320x100.jpg",
+        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-tingle-toys-pro/standard/banner-728x90.jpg",
+        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-tingle-toys-pro/standard/banner-640x100.jpg",
+        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-tingle-toys-pro/standard/banner-1280x200.jpg"
       }
     },
     {
@@ -142,7 +142,7 @@
       "isActive": true,
       "isAmazonPaid": true,
       "ageRating": 3,
-      "priority": 140,
+      "priority": 105,
       "amazonStoreURL": "amzn://apps/android?asin=B0HJ2Y86M5",
       "googlePlayURL": "",
       "iosAppStoreURL": "",
@@ -150,11 +150,11 @@
       "itchStoreURL": "",
       "picoStoreURL": "",
       "assets": {
-        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-nut-sort-pro/sale/banner-320x50.jpg",
-        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-nut-sort-pro/sale/banner-320x100.jpg",
-        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-nut-sort-pro/sale/banner-728x90.jpg",
-        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-nut-sort-pro/sale/banner-640x100.jpg",
-        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-nut-sort-pro/sale/banner-1280x200.jpg"
+        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-nut-sort-pro/standard/banner-320x50.jpg",
+        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-nut-sort-pro/standard/banner-320x100.jpg",
+        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-nut-sort-pro/standard/banner-728x90.jpg",
+        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-nut-sort-pro/standard/banner-640x100.jpg",
+        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-nut-sort-pro/standard/banner-1280x200.jpg"
       }
     },
     {
@@ -164,7 +164,7 @@
       "isActive": true,
       "isAmazonPaid": true,
       "ageRating": 3,
-      "priority": 140,
+      "priority": 105,
       "amazonStoreURL": "amzn://apps/android?asin=B0H7793CJ7",
       "googlePlayURL": "",
       "iosAppStoreURL": "",
@@ -172,11 +172,11 @@
       "itchStoreURL": "",
       "picoStoreURL": "",
       "assets": {
-        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-football-glory-pro/sale/banner-320x50.jpg",
-        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-football-glory-pro/sale/banner-320x100.jpg",
-        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-football-glory-pro/sale/banner-728x90.jpg",
-        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-football-glory-pro/sale/banner-640x100.jpg",
-        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-football-glory-pro/sale/banner-1280x200.jpg"
+        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-football-glory-pro/standard/banner-320x50.jpg",
+        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-football-glory-pro/standard/banner-320x100.jpg",
+        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-football-glory-pro/standard/banner-728x90.jpg",
+        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-football-glory-pro/standard/banner-640x100.jpg",
+        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-football-glory-pro/standard/banner-1280x200.jpg"
       }
     },
     {
@@ -186,7 +186,7 @@
       "isActive": true,
       "isAmazonPaid": true,
       "ageRating": 13,
-      "priority": 140,
+      "priority": 105,
       "amazonStoreURL": "amzn://apps/android?asin=B0D12TV34J",
       "googlePlayURL": "",
       "iosAppStoreURL": "",
@@ -194,11 +194,11 @@
       "itchStoreURL": "",
       "picoStoreURL": "",
       "assets": {
-        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-girl-two-pro/sale/banner-320x50.jpg",
-        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-girl-two-pro/sale/banner-320x100.jpg",
-        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-girl-two-pro/sale/banner-728x90.jpg",
-        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-girl-two-pro/sale/banner-640x100.jpg",
-        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-girl-two-pro/sale/banner-1280x200.jpg"
+        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-girl-two-pro/standard/banner-320x50.jpg",
+        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-girl-two-pro/standard/banner-320x100.jpg",
+        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-girl-two-pro/standard/banner-728x90.jpg",
+        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-girl-two-pro/standard/banner-640x100.jpg",
+        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-girl-two-pro/standard/banner-1280x200.jpg"
       }
     },
     {
@@ -208,7 +208,7 @@
       "isActive": true,
       "isAmazonPaid": true,
       "ageRating": 13,
-      "priority": 140,
+      "priority": 105,
       "amazonStoreURL": "amzn://apps/android?asin=B07NCY8KDX",
       "googlePlayURL": "",
       "iosAppStoreURL": "",
@@ -216,11 +216,11 @@
       "itchStoreURL": "",
       "picoStoreURL": "",
       "assets": {
-        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-girl-pro/sale/banner-320x50.jpg",
-        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-girl-pro/sale/banner-320x100.jpg",
-        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-girl-pro/sale/banner-728x90.jpg",
-        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-girl-pro/sale/banner-640x100.jpg",
-        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-girl-pro/sale/banner-1280x200.jpg"
+        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-girl-pro/standard/banner-320x50.jpg",
+        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-girl-pro/standard/banner-320x100.jpg",
+        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-girl-pro/standard/banner-728x90.jpg",
+        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-girl-pro/standard/banner-640x100.jpg",
+        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-girl-pro/standard/banner-1280x200.jpg"
       }
     },
     {
@@ -230,7 +230,7 @@
       "isActive": true,
       "isAmazonPaid": true,
       "ageRating": 3,
-      "priority": 140,
+      "priority": 105,
       "amazonStoreURL": "amzn://apps/android?asin=B09HHPQ9B3",
       "googlePlayURL": "",
       "iosAppStoreURL": "",
@@ -238,11 +238,11 @@
       "itchStoreURL": "",
       "picoStoreURL": "",
       "assets": {
-        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-pop-it-trading-pro/sale/banner-320x50.jpg",
-        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-pop-it-trading-pro/sale/banner-320x100.jpg",
-        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-pop-it-trading-pro/sale/banner-728x90.jpg",
-        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-pop-it-trading-pro/sale/banner-640x100.jpg",
-        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-pop-it-trading-pro/sale/banner-1280x200.jpg"
+        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-pop-it-trading-pro/standard/banner-320x50.jpg",
+        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-pop-it-trading-pro/standard/banner-320x100.jpg",
+        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-pop-it-trading-pro/standard/banner-728x90.jpg",
+        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-pop-it-trading-pro/standard/banner-640x100.jpg",
+        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-pop-it-trading-pro/standard/banner-1280x200.jpg"
       }
     },
     {
@@ -252,7 +252,7 @@
       "isActive": true,
       "isAmazonPaid": true,
       "ageRating": 13,
-      "priority": 140,
+      "priority": 105,
       "amazonStoreURL": "amzn://apps/android?asin=B093C7J263",
       "googlePlayURL": "",
       "iosAppStoreURL": "",
@@ -260,11 +260,11 @@
       "itchStoreURL": "",
       "picoStoreURL": "",
       "assets": {
-        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-panther-pro/sale/banner-320x50.jpg",
-        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-panther-pro/sale/banner-320x100.jpg",
-        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-panther-pro/sale/banner-728x90.jpg",
-        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-panther-pro/sale/banner-640x100.jpg",
-        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-panther-pro/sale/banner-1280x200.jpg"
+        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-panther-pro/standard/banner-320x50.jpg",
+        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-panther-pro/standard/banner-320x100.jpg",
+        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-panther-pro/standard/banner-728x90.jpg",
+        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-panther-pro/standard/banner-640x100.jpg",
+        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-panther-pro/standard/banner-1280x200.jpg"
       }
     },
     {
@@ -274,7 +274,7 @@
       "isActive": true,
       "isAmazonPaid": true,
       "ageRating": 13,
-      "priority": 140,
+      "priority": 105,
       "amazonStoreURL": "amzn://apps/android?asin=B08WL72PC3",
       "googlePlayURL": "",
       "iosAppStoreURL": "",
@@ -282,11 +282,11 @@
       "itchStoreURL": "",
       "picoStoreURL": "",
       "assets": {
-        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-winter-super-hero-pro/sale/banner-320x50.jpg",
-        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-winter-super-hero-pro/sale/banner-320x100.jpg",
-        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-winter-super-hero-pro/sale/banner-728x90.jpg",
-        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-winter-super-hero-pro/sale/banner-640x100.jpg",
-        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-winter-super-hero-pro/sale/banner-1280x200.jpg"
+        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-winter-super-hero-pro/standard/banner-320x50.jpg",
+        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-winter-super-hero-pro/standard/banner-320x100.jpg",
+        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-winter-super-hero-pro/standard/banner-728x90.jpg",
+        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-winter-super-hero-pro/standard/banner-640x100.jpg",
+        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-winter-super-hero-pro/standard/banner-1280x200.jpg"
       }
     },
     {
@@ -296,7 +296,7 @@
       "isActive": true,
       "isAmazonPaid": true,
       "ageRating": 7,
-      "priority": 140,
+      "priority": 105,
       "amazonStoreURL": "amzn://apps/android?asin=B0994S9PCH",
       "googlePlayURL": "",
       "iosAppStoreURL": "",
@@ -304,11 +304,11 @@
       "itchStoreURL": "",
       "picoStoreURL": "",
       "assets": {
-        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-fast-cars-race/sale/banner-320x50.jpg",
-        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-fast-cars-race/sale/banner-320x100.jpg",
-        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-fast-cars-race/sale/banner-728x90.jpg",
-        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-fast-cars-race/sale/banner-640x100.jpg",
-        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-fast-cars-race/sale/banner-1280x200.jpg"
+        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-fast-cars-race/standard/banner-320x50.jpg",
+        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-fast-cars-race/standard/banner-320x100.jpg",
+        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-fast-cars-race/standard/banner-728x90.jpg",
+        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-fast-cars-race/standard/banner-640x100.jpg",
+        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-fast-cars-race/standard/banner-1280x200.jpg"
       }
     },
     {
@@ -318,7 +318,7 @@
       "isActive": true,
       "isAmazonPaid": true,
       "ageRating": 13,
-      "priority": 140,
+      "priority": 105,
       "amazonStoreURL": "amzn://apps/android?asin=B07N4P79MN",
       "googlePlayURL": "",
       "iosAppStoreURL": "",
@@ -326,11 +326,11 @@
       "itchStoreURL": "",
       "picoStoreURL": "",
       "assets": {
-        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-spider-pro/sale/banner-320x50.jpg",
-        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-spider-pro/sale/banner-320x100.jpg",
-        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-spider-pro/sale/banner-728x90.jpg",
-        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-spider-pro/sale/banner-640x100.jpg",
-        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-spider-pro/sale/banner-1280x200.jpg"
+        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-spider-pro/standard/banner-320x50.jpg",
+        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-spider-pro/standard/banner-320x100.jpg",
+        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-spider-pro/standard/banner-728x90.jpg",
+        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-spider-pro/standard/banner-640x100.jpg",
+        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-spider-pro/standard/banner-1280x200.jpg"
       }
     },
     {
@@ -340,7 +340,7 @@
       "isActive": true,
       "isAmazonPaid": true,
       "ageRating": 7,
-      "priority": 140,
+      "priority": 105,
       "amazonStoreURL": "amzn://apps/android?asin=B0BWV9D8NV",
       "googlePlayURL": "",
       "iosAppStoreURL": "",
@@ -348,11 +348,11 @@
       "itchStoreURL": "",
       "picoStoreURL": "",
       "assets": {
-        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-concept-formula-pro/sale/banner-320x50.jpg",
-        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-concept-formula-pro/sale/banner-320x100.jpg",
-        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-concept-formula-pro/sale/banner-728x90.jpg",
-        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-concept-formula-pro/sale/banner-640x100.jpg",
-        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-concept-formula-pro/sale/banner-1280x200.jpg"
+        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-concept-formula-pro/standard/banner-320x50.jpg",
+        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-concept-formula-pro/standard/banner-320x100.jpg",
+        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-concept-formula-pro/standard/banner-728x90.jpg",
+        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-concept-formula-pro/standard/banner-640x100.jpg",
+        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-concept-formula-pro/standard/banner-1280x200.jpg"
       }
     },
     {
@@ -362,7 +362,7 @@
       "isActive": true,
       "isAmazonPaid": true,
       "ageRating": 18,
-      "priority": 140,
+      "priority": 105,
       "amazonStoreURL": "amzn://apps/android?asin=B0CD65VJK7",
       "googlePlayURL": "",
       "iosAppStoreURL": "",
@@ -370,11 +370,11 @@
       "itchStoreURL": "",
       "picoStoreURL": "",
       "assets": {
-        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-stealth-sniper-pro/sale/banner-320x50.jpg",
-        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-stealth-sniper-pro/sale/banner-320x100.jpg",
-        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-stealth-sniper-pro/sale/banner-728x90.jpg",
-        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-stealth-sniper-pro/sale/banner-640x100.jpg",
-        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-stealth-sniper-pro/sale/banner-1280x200.jpg"
+        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-stealth-sniper-pro/standard/banner-320x50.jpg",
+        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-stealth-sniper-pro/standard/banner-320x100.jpg",
+        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-stealth-sniper-pro/standard/banner-728x90.jpg",
+        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-stealth-sniper-pro/standard/banner-640x100.jpg",
+        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-stealth-sniper-pro/standard/banner-1280x200.jpg"
       }
     },
     {
@@ -384,7 +384,7 @@
       "isActive": true,
       "isAmazonPaid": true,
       "ageRating": 13,
-      "priority": 140,
+      "priority": 105,
       "amazonStoreURL": "amzn://apps/android?asin=B08ZR1Y73K",
       "googlePlayURL": "",
       "iosAppStoreURL": "",
@@ -392,11 +392,11 @@
       "itchStoreURL": "",
       "picoStoreURL": "",
       "assets": {
-        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-air-robot-pro/sale/banner-320x50.jpg",
-        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-air-robot-pro/sale/banner-320x100.jpg",
-        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-air-robot-pro/sale/banner-728x90.jpg",
-        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-air-robot-pro/sale/banner-640x100.jpg",
-        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-air-robot-pro/sale/banner-1280x200.jpg"
+        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-air-robot-pro/standard/banner-320x50.jpg",
+        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-air-robot-pro/standard/banner-320x100.jpg",
+        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-air-robot-pro/standard/banner-728x90.jpg",
+        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-air-robot-pro/standard/banner-640x100.jpg",
+        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-air-robot-pro/standard/banner-1280x200.jpg"
       }
     },
     {
@@ -406,7 +406,7 @@
       "isActive": true,
       "isAmazonPaid": true,
       "ageRating": 13,
-      "priority": 140,
+      "priority": 105,
       "amazonStoreURL": "amzn://apps/android?asin=B08WLD4S86",
       "googlePlayURL": "",
       "iosAppStoreURL": "",
@@ -414,11 +414,11 @@
       "itchStoreURL": "",
       "picoStoreURL": "",
       "assets": {
-        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-dragon-robot-pro/sale/banner-320x50.jpg",
-        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-dragon-robot-pro/sale/banner-320x100.jpg",
-        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-dragon-robot-pro/sale/banner-728x90.jpg",
-        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-dragon-robot-pro/sale/banner-640x100.jpg",
-        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-dragon-robot-pro/sale/banner-1280x200.jpg"
+        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-dragon-robot-pro/standard/banner-320x50.jpg",
+        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-dragon-robot-pro/standard/banner-320x100.jpg",
+        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-dragon-robot-pro/standard/banner-728x90.jpg",
+        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-dragon-robot-pro/standard/banner-640x100.jpg",
+        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-dragon-robot-pro/standard/banner-1280x200.jpg"
       }
     },
     {
@@ -428,7 +428,7 @@
       "isActive": true,
       "isAmazonPaid": true,
       "ageRating": 3,
-      "priority": 140,
+      "priority": 105,
       "amazonStoreURL": "amzn://apps/android?asin=B09NJB9GN8",
       "googlePlayURL": "",
       "iosAppStoreURL": "",
@@ -436,11 +436,11 @@
       "itchStoreURL": "",
       "picoStoreURL": "",
       "assets": {
-        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-pop-it-3d/sale/banner-320x50.jpg",
-        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-pop-it-3d/sale/banner-320x100.jpg",
-        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-pop-it-3d/sale/banner-728x90.jpg",
-        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-pop-it-3d/sale/banner-640x100.jpg",
-        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-pop-it-3d/sale/banner-1280x200.jpg"
+        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-pop-it-3d/standard/banner-320x50.jpg",
+        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-pop-it-3d/standard/banner-320x100.jpg",
+        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-pop-it-3d/standard/banner-728x90.jpg",
+        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-pop-it-3d/standard/banner-640x100.jpg",
+        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-pop-it-3d/standard/banner-1280x200.jpg"
       }
     },
     {
@@ -450,7 +450,7 @@
       "isActive": true,
       "isAmazonPaid": true,
       "ageRating": 3,
-      "priority": 140,
+      "priority": 105,
       "amazonStoreURL": "amzn://apps/android?asin=B09YY2G8M8",
       "googlePlayURL": "",
       "iosAppStoreURL": "",
@@ -458,11 +458,11 @@
       "itchStoreURL": "",
       "picoStoreURL": "",
       "assets": {
-        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-football-league-26-pro/sale/banner-320x50.jpg",
-        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-football-league-26-pro/sale/banner-320x100.jpg",
-        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-football-league-26-pro/sale/banner-728x90.jpg",
-        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-football-league-26-pro/sale/banner-640x100.jpg",
-        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-football-league-26-pro/sale/banner-1280x200.jpg"
+        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-football-league-26-pro/standard/banner-320x50.jpg",
+        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-football-league-26-pro/standard/banner-320x100.jpg",
+        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-football-league-26-pro/standard/banner-728x90.jpg",
+        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-football-league-26-pro/standard/banner-640x100.jpg",
+        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-football-league-26-pro/standard/banner-1280x200.jpg"
       }
     },
     {
@@ -472,7 +472,7 @@
       "isActive": true,
       "isAmazonPaid": true,
       "ageRating": 13,
-      "priority": 140,
+      "priority": 105,
       "amazonStoreURL": "amzn://apps/android?asin=B08W9LL7QH",
       "googlePlayURL": "",
       "iosAppStoreURL": "",
@@ -480,11 +480,11 @@
       "itchStoreURL": "",
       "picoStoreURL": "",
       "assets": {
-        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-super-spider-pro/sale/banner-320x50.jpg",
-        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-super-spider-pro/sale/banner-320x100.jpg",
-        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-super-spider-pro/sale/banner-728x90.jpg",
-        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-super-spider-pro/sale/banner-640x100.jpg",
-        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-super-spider-pro/sale/banner-1280x200.jpg"
+        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-super-spider-pro/standard/banner-320x50.jpg",
+        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-super-spider-pro/standard/banner-320x100.jpg",
+        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-super-spider-pro/standard/banner-728x90.jpg",
+        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-super-spider-pro/standard/banner-640x100.jpg",
+        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-super-spider-pro/standard/banner-1280x200.jpg"
       }
     },
     {
@@ -494,7 +494,7 @@
       "isActive": true,
       "isAmazonPaid": true,
       "ageRating": 13,
-      "priority": 140,
+      "priority": 105,
       "amazonStoreURL": "amzn://apps/android?asin=B07Q46Y79D",
       "googlePlayURL": "",
       "iosAppStoreURL": "",
@@ -502,11 +502,11 @@
       "itchStoreURL": "",
       "picoStoreURL": "",
       "assets": {
-        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-iron-spider/sale/banner-320x50.jpg",
-        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-iron-spider/sale/banner-320x100.jpg",
-        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-iron-spider/sale/banner-728x90.jpg",
-        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-iron-spider/sale/banner-640x100.jpg",
-        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-iron-spider/sale/banner-1280x200.jpg"
+        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-iron-spider/standard/banner-320x50.jpg",
+        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-iron-spider/standard/banner-320x100.jpg",
+        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-iron-spider/standard/banner-728x90.jpg",
+        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-iron-spider/standard/banner-640x100.jpg",
+        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-iron-spider/standard/banner-1280x200.jpg"
       }
     },
     {
@@ -582,7 +582,7 @@
       "isActive": true,
       "isAmazonPaid": false,
       "ageRating": 13,
-      "priority": 140,
+      "priority": 105,
       "amazonStoreURL": "",
       "googlePlayURL": "https://play.google.com/store/apps/details?id=com.extrudestudio.avenpulse.androidxr&referrer=utm_source%3Dstudio_crosspromo%26utm_medium%3Dhouse_ad%26utm_campaign%3Dbf2026-play-avenpulse",
       "iosAppStoreURL": "",
@@ -590,11 +590,11 @@
       "itchStoreURL": "",
       "picoStoreURL": "",
       "assets": {
-        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-avenpulse/sale/banner-320x50.jpg",
-        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-avenpulse/sale/banner-320x100.jpg",
-        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-avenpulse/sale/banner-728x90.jpg",
-        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-avenpulse/sale/banner-640x100.jpg",
-        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-avenpulse/sale/banner-1280x200.jpg"
+        "320x50": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-avenpulse/standard/banner-320x50.jpg",
+        "320x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-avenpulse/standard/banner-320x100.jpg",
+        "728x90": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-avenpulse/standard/banner-728x90.jpg",
+        "640x100": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-avenpulse/standard/banner-640x100.jpg",
+        "1280x200": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-play-avenpulse/standard/banner-1280x200.jpg"
       }
     },
     {
