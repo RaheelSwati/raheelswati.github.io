@@ -1,0 +1,535 @@
+1
+00:00:00,340 --> 00:00:02,340
+The hard part isn't getting a striking picture.
+
+2
+00:00:03,100 --> 00:00:06,180
+It's getting a second picture that still feels like the same animal.
+
+3
+00:00:06,900 --> 00:00:08,400
+I'll show you the actual Gemini setup.
+
+4
+00:00:09,200 --> 00:00:11,840
+Then put three very different creatures side by side.
+
+5
+00:00:12,480 --> 00:00:13,460
+Watch the lizard's sails,
+
+6
+00:00:13,960 --> 00:00:14,520
+the owl's face,
+
+7
+00:00:14,940 --> 00:00:15,620
+and the crab's claws.
+
+8
+00:00:16,600 --> 00:00:19,960
+Those details tell you more than how dramatic the new shot looks.
+
+9
+00:00:20,520 --> 00:00:22,180
+On the Extrude Studio Field Lab page,
+
+10
+00:00:22,660 --> 00:00:23,360
+look for Scene Match.
+
+11
+00:00:24,080 --> 00:00:24,920
+Click Download ZIP.
+
+12
+00:00:25,560 --> 00:00:26,320
+Keep the ZIP unopened.
+
+13
+00:00:27,160 --> 00:00:28,840
+Specimen Builder is the companion skill
+
+14
+00:00:28,840 --> 00:00:30,640
+for inventing your starting creature.
+
+15
+00:00:31,420 --> 00:00:32,460
+In Gemini on your computer,
+
+16
+00:00:33,220 --> 00:00:35,360
+open Customize and choose Skills.
+
+17
+00:00:36,380 --> 00:00:36,820
+Click Create.
+
+18
+00:00:37,700 --> 00:00:38,060
+Then Upload.
+
+19
+00:00:38,960 --> 00:00:42,060
+Click Files and select ExtrudeSceneMatch.zip.
+
+20
+00:00:42,940 --> 00:00:44,460
+Gemini opens the Skill Editor.
+
+21
+00:00:45,300 --> 00:00:46,160
+Check the name at the top.
+
+22
+00:00:47,020 --> 00:00:48,740
+Then click Create to install it.
+
+23
+00:00:49,320 --> 00:00:50,740
+Before you ask for a second angle,
+
+24
+00:00:51,280 --> 00:00:54,800
+make a reference where you can actually judge what stayed the same.
+
+25
+00:00:55,540 --> 00:00:56,080
+On Field Lab,
+
+26
+00:00:56,780 --> 00:00:57,960
+Download Specimen Builder.
+
+27
+00:00:58,860 --> 00:01:01,400
+Import that zip the same way you import Scene Match.
+
+28
+00:01:02,160 --> 00:01:03,260
+In a fresh Gemini chat,
+
+29
+00:01:03,920 --> 00:01:06,700
+type the At Sign and Pick Extrude Specimen Builder.
+
+30
+00:01:07,640 --> 00:01:08,840
+Then describe a habitat,
+
+31
+00:01:09,280 --> 00:01:09,800
+a body shape,
+
+32
+00:01:10,240 --> 00:01:12,580
+and three features you can spot from across the room.
+
+33
+00:01:13,280 --> 00:01:16,460
+My brief was a jade reptile on salt flats at dawn,
+
+34
+00:01:16,980 --> 00:01:18,400
+with two translucent sails,
+
+35
+00:01:19,040 --> 00:01:21,120
+a round amber eye and a banded tail.
+
+36
+00:01:21,860 --> 00:01:23,040
+Ask for a full body shot,
+
+37
+00:01:23,500 --> 00:01:23,900
+so the head,
+
+38
+00:01:24,400 --> 00:01:24,540
+feet,
+
+39
+00:01:25,000 --> 00:01:26,020
+and tail are all visible.
+
+40
+00:01:26,920 --> 00:01:27,620
+Before moving on,
+
+41
+00:01:27,880 --> 00:01:30,260
+open the first result and look at the image itself.
+
+42
+00:01:31,120 --> 00:01:32,680
+The tall sail sits behind the shoulders.
+
+43
+00:01:33,460 --> 00:01:35,180
+There are pale spots beside the eye,
+
+44
+00:01:35,680 --> 00:01:38,000
+and you can count the dark rings near the tail tip.
+
+45
+00:01:38,580 --> 00:01:40,740
+You can download this exact starting image
+
+46
+00:01:40,740 --> 00:01:42,860
+from Field Lab. If you make your own,
+
+47
+00:01:43,340 --> 00:01:45,400
+use the Download button in Gemini to save it.
+
+48
+00:01:45,860 --> 00:01:47,940
+Keep that first image somewhere easy to find.
+
+49
+00:01:48,540 --> 00:01:51,320
+That's the image we'll attach when we change the scene.
+
+50
+00:01:52,100 --> 00:01:52,660
+Open a new chat.
+
+51
+00:01:53,240 --> 00:01:53,840
+Click the Plus button.
+
+52
+00:01:54,540 --> 00:01:56,540
+Choose Upload Files and attach the first image.
+
+53
+00:01:57,060 --> 00:01:57,780
+In the prompt box,
+
+54
+00:01:58,120 --> 00:02:00,800
+type the At Sign and choose Extrude Scene Match.
+
+55
+00:02:01,580 --> 00:02:03,780
+Describe a new action and a new camera position.
+
+56
+00:02:04,440 --> 00:02:06,020
+Ask for a low shot of the glider,
+
+57
+00:02:06,180 --> 00:02:07,940
+drinking from a moonlit salt pool.
+
+58
+00:02:08,640 --> 00:02:09,610
+I kept the amber eye,
+
+59
+00:02:10,140 --> 00:02:11,440
+the two translucent sails,
+
+60
+00:02:11,760 --> 00:02:12,600
+and the dark tail bands.
+
+61
+00:02:13,320 --> 00:02:14,440
+Then I pressed Send.
+
+62
+00:02:15,260 --> 00:02:17,280
+Let's check the match with both pictures still.
+
+63
+00:02:18,060 --> 00:02:18,360
+At dawn,
+
+64
+00:02:18,920 --> 00:02:21,940
+the glider stands on dry salt and looks toward the left.
+
+65
+00:02:22,720 --> 00:02:23,300
+In the new shot,
+
+66
+00:02:23,900 --> 00:02:25,760
+its head dips toward the water on the right.
+
+67
+00:02:26,460 --> 00:02:26,660
+The eye shape is a little bit more.
+
+68
+00:02:26,720 --> 00:02:28,960
+High and pale cheek spots are still recognizable,
+
+69
+00:02:30,060 --> 00:02:31,400
+and you can see both ribbed sails.
+
+70
+00:02:32,440 --> 00:02:35,620
+The outline and spacing of the tail bands changed a little.
+
+71
+00:02:36,420 --> 00:02:38,340
+For concept art, that might be fine.
+
+72
+00:02:39,160 --> 00:02:41,500
+For a sequence where the character must match closely,
+
+73
+00:02:42,340 --> 00:02:45,600
+ask Gemini to correct one visible feature at a time,
+
+74
+00:02:46,160 --> 00:02:49,600
+or return to the first image and generate a fresh shot.
+
+75
+00:02:51,320 --> 00:02:53,520
+Quick favor before we get back to it.
+
+76
+00:02:53,980 --> 00:02:56,060
+If this gave you an idea worth trying,
+
+77
+00:02:56,580 --> 00:02:57,000
+hit Like.
+
+78
+00:02:57,700 --> 00:03:01,140
+It helps me see which tools you want me to dig into next.
+
+79
+00:03:02,020 --> 00:03:03,980
+And if you want more hands-on tests,
+
+80
+00:03:04,860 --> 00:03:05,960
+subscribe to the channel.
+
+81
+00:03:06,720 --> 00:03:08,180
+I'll show you what actually worked,
+
+82
+00:03:08,800 --> 00:03:09,670
+where it fell short,
+
+83
+00:03:10,400 --> 00:03:12,140
+and how to try it yourself.
+
+84
+00:03:13,320 --> 00:03:15,680
+Thanks for helping me keep these videos going.
+
+85
+00:03:16,280 --> 00:03:16,920
+Alright,
+
+86
+00:03:17,620 --> 00:03:18,280
+back to it.
+
+87
+00:03:20,860 --> 00:03:22,780
+Try a subject with much finer detail.
+
+88
+00:03:23,760 --> 00:03:25,660
+I asked Gemini for two views of an
+
+89
+00:03:25,660 --> 00:03:27,800
+imaginary bracken owl in one image.
+
+90
+00:03:28,580 --> 00:03:28,860
+The first
+
+91
+00:03:29,120 --> 00:03:30,600
+panel is perched in a green forest.
+
+92
+00:03:31,480 --> 00:03:34,900
+The second puts the owl in flight across a darker gap in the trees.
+
+93
+00:03:35,820 --> 00:03:36,000
+In a
+
+94
+00:03:36,000 --> 00:03:36,760
+change like this,
+
+95
+00:03:37,360 --> 00:03:39,180
+the wings do most of the visual work.
+
+96
+00:03:39,700 --> 00:03:41,120
+To decide whether the bird matches,
+
+97
+00:03:41,920 --> 00:03:42,420
+check the face
+
+98
+00:03:42,420 --> 00:03:43,560
+before you look at the wings.
+
+99
+00:03:44,540 --> 00:03:46,970
+Find the copper around the eyes and the pale brows,
+
+100
+00:03:47,620 --> 00:03:48,680
+then look for the two tail
+
+101
+00:03:49,020 --> 00:03:49,160
+bars.
+
+102
+00:03:49,780 --> 00:03:51,180
+If the new angle lets you see them,
+
+103
+00:03:51,820 --> 00:03:54,560
+an obscured marking is something you still need to check.
+
+104
+00:03:55,240 --> 00:03:57,420
+If that detail matters in your next cut,
+
+105
+00:03:58,080 --> 00:04:00,540
+ask for a side view where the tail is fully visible.
+
+106
+00:04:01,500 --> 00:04:04,020
+The last example is all about left and right.
+
+107
+00:04:04,860 --> 00:04:07,020
+I asked Gemini for a violet tide pool
+
+108
+00:04:07,020 --> 00:04:09,060
+crab with three pale forehead spots,
+
+109
+00:04:09,980 --> 00:04:12,600
+a broad orange claw and a smaller purple one.
+
+110
+00:04:13,380 --> 00:04:15,240
+In the first panel, the camera looks down.
+
+111
+00:04:16,200 --> 00:04:18,640
+In the second, it drops almost to water level.
+
+112
+00:04:19,320 --> 00:04:20,560
+When the camera changes sides,
+
+113
+00:04:21,380 --> 00:04:23,820
+the big claw can move to the other side of the picture.
+
+114
+00:04:24,580 --> 00:04:26,050
+To tell if it genuinely changed,
+
+115
+00:04:26,920 --> 00:04:28,780
+look at where the claw joins the body.
+
+116
+00:04:29,520 --> 00:04:31,660
+Wet reflections can also hide the forehead markings.
+
+117
+00:04:32,620 --> 00:04:34,450
+If I needed this crab in a real sequence,
+
+118
+00:04:35,060 --> 00:04:38,180
+I'd check the claws and markings before I signed off on the lighting.
+
+119
+00:04:38,980 --> 00:04:40,680
+Here's the part to take into your own workflow.
+
+120
+00:04:41,520 --> 00:04:42,440
+Save the first good image.
+
+121
+00:04:43,260 --> 00:04:45,900
+Write down the three features the viewer should be able to recognize.
+
+122
+00:04:46,740 --> 00:04:47,860
+Ask for one clear camera angle and one of the features.
+
+123
+00:04:48,880 --> 00:04:49,350
+One clear action.
+
+124
+00:04:50,240 --> 00:04:51,100
+If a feature goes missing,
+
+125
+00:04:51,720 --> 00:04:54,160
+go back to that first reference and correct it by name.
+
+126
+00:04:54,880 --> 00:04:56,860
+For the glider, I'd say keep both ribbed
+
+127
+00:04:56,960 --> 00:04:59,160
+sails with dark tail rings at the tip.
+
+128
+00:04:59,780 --> 00:05:01,660
+For the owl, I'd ask for the tail in view.
+
+129
+00:05:02,360 --> 00:05:02,660
+For the crab,
+
+130
+00:05:03,280 --> 00:05:06,600
+I'd specify which claw is larger from the animal's point of view.
+
+131
+00:05:07,000 --> 00:05:08,640
+On the Field Lab page, you'll find the images,
+
+132
+00:05:09,460 --> 00:05:11,220
+both skill files and the actual prompts.
+
+133
+00:05:12,180 --> 00:05:14,000
+You can start with the same glider and
+
+134
+00:05:14,020 --> 00:05:15,860
+see how closely your new shot matches.
