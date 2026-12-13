@@ -318,7 +318,8 @@ video.unrulymedia.com, 324806554, RESELLER, a670c89d4a324e47
 admanmedia.com, 2153, RESELLER
 conversantmedia.com, 100396, RESELLER, 03113cd04947736d
 app-stock.com, 562114, RESELLER, ed8c126ea5971415
-sharethrough.com, K5WDGAsP, RESELLER, d53b998a7bd4ecd2google.com, pub-4994757641737321, DIRECT, f08c47fec0942fa0
+sharethrough.com, K5WDGAsP, RESELLER, d53b998a7bd4ecd2
+google.com, pub-4994757641737321, DIRECT, f08c47fec0942fa0
 mintegral.com, 56527, DIRECT, 0aeed750c80d6423
 pokkt.com, 7139, RESELLER, c45702d9311e25fd
 appads.in, 107139, RESELLER
