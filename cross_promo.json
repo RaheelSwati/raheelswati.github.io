@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-22T17:08:49+00:00",
+  "updatedAt": "2026-12-22T17:13:48+00:00",
   "promotions": [
     {
       "gameTitle": "Boxing Legends: 3D Real Fight",
@@ -1054,10 +1054,12 @@
       "portraitImageURL": "https://raheelswati.github.io/promo/voltrafter-2027/amazon-pro/interstitial-portrait.jpg",
       "bannerImageURL": "https://raheelswati.github.io/promo/voltrafter-2027/amazon-pro/banner-320x50.jpg",
       "bannerManifestURL": "https://raheelswati.github.io/voltrafter_banner_manifest.json",
-      "videoURL": "",
+      "videoURL": "https://github.com/raheelswati/raheelswati.github.io/releases/download/voltrafter-media-2027/amazon-pro.mp4",
       "portraitVideoURL": "",
-      "videoVariants": [],
-      "creativeType": "image",
+      "videoVariants": [
+        "https://github.com/raheelswati/raheelswati.github.io/releases/download/voltrafter-media-2027/amazon-pro.mp4"
+      ],
+      "creativeType": "video",
       "priority": 105,
       "isAmazonPaid": true,
       "ageRating": 13,
@@ -2253,10 +2255,13 @@
       "portraitImageURL": "https://raheelswati.github.io/promo/voltrafter-2027/amazon-free/interstitial-portrait.jpg",
       "bannerImageURL": "https://raheelswati.github.io/promo/voltrafter-2027/amazon-free/banner-320x50.jpg",
       "bannerManifestURL": "https://raheelswati.github.io/voltrafter_banner_manifest.json",
-      "videoURL": "",
+      "videoURL": "https://github.com/raheelswati/raheelswati.github.io/releases/download/voltrafter-media-2027/amazon-free-kestrel.mp4",
       "portraitVideoURL": "",
-      "videoVariants": [],
-      "creativeType": "image",
+      "videoVariants": [
+        "https://github.com/raheelswati/raheelswati.github.io/releases/download/voltrafter-media-2027/amazon-free-kestrel.mp4",
+        "https://github.com/raheelswati/raheelswati.github.io/releases/download/voltrafter-media-2027/amazon-free-shatter.mp4"
+      ],
+      "creativeType": "video",
       "priority": 100,
       "isAmazonPaid": false,
       "ageRating": 13,
@@ -2280,10 +2285,13 @@
       "portraitImageURL": "https://raheelswati.github.io/promo/voltrafter-2027/play-free/interstitial-portrait.jpg",
       "bannerImageURL": "https://raheelswati.github.io/promo/voltrafter-2027/play-free/banner-320x50.jpg",
       "bannerManifestURL": "https://raheelswati.github.io/voltrafter_banner_manifest.json",
-      "videoURL": "",
+      "videoURL": "https://github.com/raheelswati/raheelswati.github.io/releases/download/voltrafter-media-2027/play-free-kestrel.mp4",
       "portraitVideoURL": "",
-      "videoVariants": [],
-      "creativeType": "image",
+      "videoVariants": [
+        "https://github.com/raheelswati/raheelswati.github.io/releases/download/voltrafter-media-2027/play-free-kestrel.mp4",
+        "https://github.com/raheelswati/raheelswati.github.io/releases/download/voltrafter-media-2027/play-free-shatter.mp4"
+      ],
+      "creativeType": "video",
       "priority": 100,
       "isAmazonPaid": false,
       "ageRating": 18,
