@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-22T17:08:49+00:00",
+  "integrationStatus": "requires_banner_renderer_support",
+  "promotions": [
+    {
+      "creativeId": "voltrafter-2027-amazon-pro",
+      "gameTitle": "Super Spider Flying Rope Hero Pro",
+      "packageName": "com.Amazon.RaceStormStudio.spider.flying.rope.hero.pro",
+      "googlePlayURL": "",
+      "amazonStoreURL": "amzn://apps/android?p=com.Amazon.RaceStormStudio.spider.flying.rope.hero.pro",
+      "priority": 105,
+      "isAmazonPaid": true,
+      "isActive": true,
+      "ageRating": 13,
+      "excludedPackageNames": [
+        "com.Amazon.RaceStormStudio.spider.flying.rope.hero.pro",
+        "com.Amazon.RaceStormStudio.spider.flying.rope.hero",
+        "com.RaceStormStudio.spider.flying.rope.hero",
+        "com.RaceStormStudio.voltrafter.pro"
+      ],
+      "assets": {
+        "320x50": "https://raheelswati.github.io/promo/voltrafter-2027/amazon-pro/banner-320x50.jpg",
+        "320x100": "https://raheelswati.github.io/promo/voltrafter-2027/amazon-pro/banner-320x100.jpg",
+        "728x90": "https://raheelswati.github.io/promo/voltrafter-2027/amazon-pro/banner-728x90.jpg",
+        "640x100": "https://raheelswati.github.io/promo/voltrafter-2027/amazon-pro/banner-640x100.jpg",
+        "1280x200": "https://raheelswati.github.io/promo/voltrafter-2027/amazon-pro/banner-1280x200.jpg"
+      }
+    },
+    {
+      "creativeId": "voltrafter-2027-amazon-free",
+      "gameTitle": "Super Spider Flying Rope Hero 2027",
+      "packageName": "com.Amazon.RaceStormStudio.spider.flying.rope.hero",
+      "googlePlayURL": "",
+      "amazonStoreURL": "amzn://apps/android?p=com.Amazon.RaceStormStudio.spider.flying.rope.hero",
+      "priority": 100,
+      "isAmazonPaid": false,
+      "isActive": true,
+      "ageRating": 13,
+      "excludedPackageNames": [
+        "com.Amazon.RaceStormStudio.spider.flying.rope.hero.pro",
+        "com.Amazon.RaceStormStudio.spider.flying.rope.hero",
+        "com.RaceStormStudio.spider.flying.rope.hero",
+        "com.RaceStormStudio.voltrafter.pro"
+      ],
+      "assets": {
+        "320x50": "https://raheelswati.github.io/promo/voltrafter-2027/amazon-free/banner-320x50.jpg",
+        "320x100": "https://raheelswati.github.io/promo/voltrafter-2027/amazon-free/banner-320x100.jpg",
+        "728x90": "https://raheelswati.github.io/promo/voltrafter-2027/amazon-free/banner-728x90.jpg",
+        "640x100": "https://raheelswati.github.io/promo/voltrafter-2027/amazon-free/banner-640x100.jpg",
+        "1280x200": "https://raheelswati.github.io/promo/voltrafter-2027/amazon-free/banner-1280x200.jpg"
+      }
+    },
+    {
+      "creativeId": "voltrafter-2027-play-free",
+      "gameTitle": "VoltRafter: Rope Hero City",
+      "packageName": "com.RaceStormStudio.spider.flying.rope.hero",
+      "googlePlayURL": "https://play.google.com/store/apps/details?id=com.RaceStormStudio.spider.flying.rope.hero&referrer=utm_source%3Dstudio_crosspromo%26utm_medium%3Dhouse_ad%26utm_campaign%3Dvoltrafter-2027-play-free",
+      "amazonStoreURL": "",
+      "priority": 100,
+      "isAmazonPaid": false,
+      "isActive": true,
+      "ageRating": 18,
+      "excludedPackageNames": [
+        "com.Amazon.RaceStormStudio.spider.flying.rope.hero.pro",
+        "com.Amazon.RaceStormStudio.spider.flying.rope.hero",
+        "com.RaceStormStudio.spider.flying.rope.hero",
+        "com.RaceStormStudio.voltrafter.pro"
+      ],
+      "assets": {
+        "320x50": "https://raheelswati.github.io/promo/voltrafter-2027/play-free/banner-320x50.jpg",
+        "320x100": "https://raheelswati.github.io/promo/voltrafter-2027/play-free/banner-320x100.jpg",
+        "728x90": "https://raheelswati.github.io/promo/voltrafter-2027/play-free/banner-728x90.jpg",
+        "640x100": "https://raheelswati.github.io/promo/voltrafter-2027/play-free/banner-640x100.jpg",
+        "1280x200": "https://raheelswati.github.io/promo/voltrafter-2027/play-free/banner-1280x200.jpg"
+      }
+    }
+  ]
+}

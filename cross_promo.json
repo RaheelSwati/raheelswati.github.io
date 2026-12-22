@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-14T17:52:54+00:00",
+  "updatedAt": "2026-12-22T17:08:49+00:00",
   "promotions": [
     {
       "gameTitle": "Boxing Legends: 3D Real Fight",
@@ -1047,49 +1047,29 @@
     {
       "gameTitle": "Super Spider Flying Rope Hero Pro",
       "packageName": "com.Amazon.RaceStormStudio.spider.flying.rope.hero.pro",
-      "amazonStoreURL": "amzn://apps/android?asin=B08W9LL7QH",
       "googlePlayURL": "",
+      "amazonStoreURL": "amzn://apps/android?p=com.Amazon.RaceStormStudio.spider.flying.rope.hero.pro",
       "iosAppStoreURL": "",
-      "metaStoreURL": "",
-      "itchStoreURL": "",
-      "picoStoreURL": "",
-      "imageURL": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-super-spider-pro/standard/interstitial-landscape.jpg",
-      "portraitImageURL": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-super-spider-pro/standard/interstitial-portrait.jpg",
-      "videoURL": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-super-spider-pro/standard/video-landscape.mp4",
-      "portraitVideoURL": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-super-spider-pro/standard/video-portrait.mp4",
-      "bannerImageURL": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-super-spider-pro/standard/banner-320x50.jpg",
-      "bannerManifestURL": "https://raheelswati.github.io/promo/black-friday-2026/banner-manifest.json",
-      "creativeType": "video",
+      "imageURL": "https://raheelswati.github.io/promo/voltrafter-2027/amazon-pro/interstitial-landscape.jpg",
+      "portraitImageURL": "https://raheelswati.github.io/promo/voltrafter-2027/amazon-pro/interstitial-portrait.jpg",
+      "bannerImageURL": "https://raheelswati.github.io/promo/voltrafter-2027/amazon-pro/banner-320x50.jpg",
+      "bannerManifestURL": "https://raheelswati.github.io/voltrafter_banner_manifest.json",
+      "videoURL": "",
+      "portraitVideoURL": "",
+      "videoVariants": [],
+      "creativeType": "image",
       "priority": 105,
-      "ageRating": 13,
       "isAmazonPaid": true,
+      "ageRating": 13,
       "isActive": true,
-      "creativeId": "bf2026-amazon-super-spider-pro",
-      "store": "Amazon Appstore",
-      "developer": "Race Storm Studio",
-      "description": "Fly and swing through the city",
-      "webStoreURL": "https://www.amazon.com/dp/B08W9LL7QH",
-      "offer": {
-        "campaign": "Black Friday 2026",
-        "discountPercent": 50,
-        "startsAt": "2026-11-27T00:00:00Z",
-        "endsAt": "2026-12-04T00:00:00Z",
-        "requiresEligibleCode": false,
-        "standardAssets": {
-          "imageURL": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-super-spider-pro/standard/interstitial-landscape.jpg",
-          "portraitImageURL": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-super-spider-pro/standard/interstitial-portrait.jpg",
-          "videoURL": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-super-spider-pro/standard/video-landscape.mp4",
-          "portraitVideoURL": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-super-spider-pro/standard/video-portrait.mp4",
-          "bannerImageURL": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-super-spider-pro/standard/banner-320x50.jpg"
-        },
-        "saleAssets": {
-          "imageURL": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-super-spider-pro/sale/interstitial-landscape.jpg",
-          "portraitImageURL": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-super-spider-pro/sale/interstitial-portrait.jpg",
-          "videoURL": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-super-spider-pro/sale/video-landscape.mp4",
-          "portraitVideoURL": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-super-spider-pro/sale/video-portrait.mp4",
-          "bannerImageURL": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-super-spider-pro/sale/banner-320x50.jpg"
-        }
-      }
+      "creativeId": "voltrafter-2027-amazon-pro",
+      "gameFamily": "voltrafter",
+      "excludedPackageNames": [
+        "com.Amazon.RaceStormStudio.spider.flying.rope.hero.pro",
+        "com.Amazon.RaceStormStudio.spider.flying.rope.hero",
+        "com.RaceStormStudio.spider.flying.rope.hero",
+        "com.RaceStormStudio.voltrafter.pro"
+      ]
     },
     {
       "gameTitle": "Flying Iron Spider Super Hero Game",
@@ -2262,6 +2242,60 @@
       "ageRating": 4,
       "isActive": true,
       "creativeId": "ios-office-flip-second-chance"
+    },
+    {
+      "gameTitle": "Super Spider Flying Rope Hero 2027",
+      "packageName": "com.Amazon.RaceStormStudio.spider.flying.rope.hero",
+      "googlePlayURL": "",
+      "amazonStoreURL": "amzn://apps/android?p=com.Amazon.RaceStormStudio.spider.flying.rope.hero",
+      "iosAppStoreURL": "",
+      "imageURL": "https://raheelswati.github.io/promo/voltrafter-2027/amazon-free/interstitial-landscape.jpg",
+      "portraitImageURL": "https://raheelswati.github.io/promo/voltrafter-2027/amazon-free/interstitial-portrait.jpg",
+      "bannerImageURL": "https://raheelswati.github.io/promo/voltrafter-2027/amazon-free/banner-320x50.jpg",
+      "bannerManifestURL": "https://raheelswati.github.io/voltrafter_banner_manifest.json",
+      "videoURL": "",
+      "portraitVideoURL": "",
+      "videoVariants": [],
+      "creativeType": "image",
+      "priority": 100,
+      "isAmazonPaid": false,
+      "ageRating": 13,
+      "isActive": true,
+      "creativeId": "voltrafter-2027-amazon-free",
+      "gameFamily": "voltrafter",
+      "excludedPackageNames": [
+        "com.Amazon.RaceStormStudio.spider.flying.rope.hero.pro",
+        "com.Amazon.RaceStormStudio.spider.flying.rope.hero",
+        "com.RaceStormStudio.spider.flying.rope.hero",
+        "com.RaceStormStudio.voltrafter.pro"
+      ]
+    },
+    {
+      "gameTitle": "VoltRafter: Rope Hero City",
+      "packageName": "com.RaceStormStudio.spider.flying.rope.hero",
+      "googlePlayURL": "https://play.google.com/store/apps/details?id=com.RaceStormStudio.spider.flying.rope.hero&referrer=utm_source%3Dstudio_crosspromo%26utm_medium%3Dhouse_ad%26utm_campaign%3Dvoltrafter-2027-play-free",
+      "amazonStoreURL": "",
+      "iosAppStoreURL": "",
+      "imageURL": "https://raheelswati.github.io/promo/voltrafter-2027/play-free/interstitial-landscape.jpg",
+      "portraitImageURL": "https://raheelswati.github.io/promo/voltrafter-2027/play-free/interstitial-portrait.jpg",
+      "bannerImageURL": "https://raheelswati.github.io/promo/voltrafter-2027/play-free/banner-320x50.jpg",
+      "bannerManifestURL": "https://raheelswati.github.io/voltrafter_banner_manifest.json",
+      "videoURL": "",
+      "portraitVideoURL": "",
+      "videoVariants": [],
+      "creativeType": "image",
+      "priority": 100,
+      "isAmazonPaid": false,
+      "ageRating": 18,
+      "isActive": true,
+      "creativeId": "voltrafter-2027-play-free",
+      "gameFamily": "voltrafter",
+      "excludedPackageNames": [
+        "com.Amazon.RaceStormStudio.spider.flying.rope.hero.pro",
+        "com.Amazon.RaceStormStudio.spider.flying.rope.hero",
+        "com.RaceStormStudio.spider.flying.rope.hero",
+        "com.RaceStormStudio.voltrafter.pro"
+      ]
     }
   ]
 }
