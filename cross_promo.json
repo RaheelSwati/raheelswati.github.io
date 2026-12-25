@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-25T03:19:31+00:00",
+  "updatedAt": "2026-12-25T03:48:55+00:00",
   "promotions": [
     {
       "gameTitle": "Boxing Legends: 3D Real Fight",
@@ -724,11 +724,11 @@
       "metaStoreURL": "",
       "itchStoreURL": "",
       "picoStoreURL": "",
-      "imageURL": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-spider-pro/standard/interstitial-landscape.jpg",
-      "portraitImageURL": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-spider-pro/standard/interstitial-portrait.jpg",
-      "videoURL": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-spider-pro/standard/video-landscape.mp4",
-      "portraitVideoURL": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-spider-pro/standard/video-portrait.mp4",
-      "bannerImageURL": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-spider-pro/standard/banner-320x50.jpg",
+      "imageURL": "https://raheelswati.github.io/promo/spider-2027/flying-spider-pro-interstitial-landscape.jpg",
+      "portraitImageURL": "https://raheelswati.github.io/promo/spider-2027/flying-spider-pro-interstitial-portrait.jpg",
+      "videoURL": "https://raheelswati.github.io/promo/spider-2027/flying-spider-pro-landscape.mp4",
+      "portraitVideoURL": "https://raheelswati.github.io/promo/spider-2027/flying-spider-pro-portrait.mp4",
+      "bannerImageURL": "https://raheelswati.github.io/promo/spider-2027/flying-spider-pro-banner-320x50.jpg",
       "bannerManifestURL": "https://raheelswati.github.io/promo/black-friday-2026/banner-manifest.json",
       "creativeType": "video",
       "priority": 105,
@@ -747,11 +747,11 @@
         "endsAt": "2026-12-04T00:00:00Z",
         "requiresEligibleCode": false,
         "standardAssets": {
-          "imageURL": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-spider-pro/standard/interstitial-landscape.jpg",
-          "portraitImageURL": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-spider-pro/standard/interstitial-portrait.jpg",
-          "videoURL": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-spider-pro/standard/video-landscape.mp4",
-          "portraitVideoURL": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-spider-pro/standard/video-portrait.mp4",
-          "bannerImageURL": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-spider-pro/standard/banner-320x50.jpg"
+          "imageURL": "https://raheelswati.github.io/promo/spider-2027/flying-spider-pro-interstitial-landscape.jpg",
+          "portraitImageURL": "https://raheelswati.github.io/promo/spider-2027/flying-spider-pro-interstitial-portrait.jpg",
+          "videoURL": "https://raheelswati.github.io/promo/spider-2027/flying-spider-pro-landscape.mp4",
+          "portraitVideoURL": "https://raheelswati.github.io/promo/spider-2027/flying-spider-pro-portrait.mp4",
+          "bannerImageURL": "https://raheelswati.github.io/promo/spider-2027/flying-spider-pro-banner-320x50.jpg"
         },
         "saleAssets": {
           "imageURL": "https://raheelswati.github.io/promo/black-friday-2026/bf2026-amazon-flying-spider-pro/sale/interstitial-landscape.jpg",
@@ -1054,9 +1054,13 @@
       "portraitImageURL": "https://raheelswati.github.io/promo/voltrafter-2027/amazon-pro/interstitial-portrait.jpg",
       "bannerImageURL": "https://raheelswati.github.io/promo/voltrafter-2027/amazon-pro/banner-320x50.jpg",
       "bannerManifestURL": "https://raheelswati.github.io/voltrafter_banner_manifest.json",
-      "videoURL": "https://github.com/raheelswati/raheelswati.github.io/releases/download/voltrafter-media-2027/amazon-pro.mp4",
-      "portraitVideoURL": "",
+      "videoURL": "https://raheelswati.github.io/promo/spider-2027/super-spider-pro-echo-landscape.mp4",
+      "portraitVideoURL": "https://raheelswati.github.io/promo/spider-2027/super-spider-pro-portrait.mp4",
       "videoVariants": [
+        "https://raheelswati.github.io/promo/spider-2027/super-spider-pro-echo-landscape.mp4",
+        "https://raheelswati.github.io/promo/spider-2027/super-spider-pro-gravity-landscape.mp4",
+        "https://raheelswati.github.io/promo/spider-2027/super-spider-pro-overtime-landscape.mp4",
+        "https://raheelswati.github.io/promo/spider-2027/super-spider-pro-arc-landscape.mp4",
         "https://github.com/raheelswati/raheelswati.github.io/releases/download/voltrafter-media-2027/amazon-pro.mp4"
       ],
       "creativeType": "video",
@@ -1807,7 +1811,7 @@
       "bannerImageURL": "https://raheelswati.github.io/promo/voltrafter-2027/amazon-free/banner-320x50.jpg",
       "bannerManifestURL": "https://raheelswati.github.io/voltrafter_banner_manifest.json",
       "videoURL": "https://github.com/raheelswati/raheelswati.github.io/releases/download/voltrafter-media-2027/amazon-free-kestrel.mp4",
-      "portraitVideoURL": "",
+      "portraitVideoURL": "https://raheelswati.github.io/promo/spider-2027/super-spider-portrait.mp4",
       "videoVariants": [
         "https://github.com/raheelswati/raheelswati.github.io/releases/download/voltrafter-media-2027/amazon-free-kestrel.mp4",
         "https://github.com/raheelswati/raheelswati.github.io/releases/download/voltrafter-media-2027/amazon-free-shatter.mp4"
@@ -1837,7 +1841,7 @@
       "bannerImageURL": "https://raheelswati.github.io/promo/voltrafter-2027/play-free/banner-320x50.jpg",
       "bannerManifestURL": "https://raheelswati.github.io/voltrafter_banner_manifest.json",
       "videoURL": "https://github.com/raheelswati/raheelswati.github.io/releases/download/voltrafter-media-2027/play-free-kestrel.mp4",
-      "portraitVideoURL": "",
+      "portraitVideoURL": "https://raheelswati.github.io/promo/spider-2027/voltrafter-portrait.mp4",
       "videoVariants": [
         "https://github.com/raheelswati/raheelswati.github.io/releases/download/voltrafter-media-2027/play-free-kestrel.mp4",
         "https://github.com/raheelswati/raheelswati.github.io/releases/download/voltrafter-media-2027/play-free-shatter.mp4"
@@ -1854,6 +1858,31 @@
         "com.Amazon.RaceStormStudio.spider.flying.rope.hero",
         "com.RaceStormStudio.spider.flying.rope.hero",
         "com.RaceStormStudio.voltrafter.pro"
+      ]
+    },
+    {
+      "gameTitle": "Zephrail: City Swing Hero",
+      "packageName": "com.extrudegaming.zephrail.cityswing",
+      "googlePlayURL": "https://play.google.com/store/apps/details?id=com.extrudegaming.zephrail.cityswing&referrer=utm_source%3Dstudio_crosspromo%26utm_medium%3Dhouse_ad%26utm_campaign%3Dzephrail-2027-play-free",
+      "amazonStoreURL": "",
+      "iosAppStoreURL": "",
+      "imageURL": "https://raheelswati.github.io/promo/spider-2027/zephrail-interstitial-landscape.jpg",
+      "portraitImageURL": "https://raheelswati.github.io/promo/spider-2027/zephrail-interstitial-portrait.jpg",
+      "bannerImageURL": "https://raheelswati.github.io/promo/spider-2027/zephrail-banner-320x50.jpg",
+      "videoURL": "https://raheelswati.github.io/promo/spider-2027/zephrail-landscape.mp4",
+      "portraitVideoURL": "https://raheelswati.github.io/promo/spider-2027/zephrail-portrait.mp4",
+      "videoVariants": [
+        "https://raheelswati.github.io/promo/spider-2027/zephrail-landscape.mp4"
+      ],
+      "creativeType": "video",
+      "priority": 105,
+      "isAmazonPaid": false,
+      "ageRating": 16,
+      "isActive": true,
+      "creativeId": "zephrail-2027-play-free",
+      "gameFamily": "zephrail",
+      "excludedPackageNames": [
+        "com.extrudegaming.zephrail.cityswing"
       ]
     }
   ]
