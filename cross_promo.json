@@ -1,12 +1,12 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-31T01:42:10.450138+05:00",
+  "updatedAt": "2026-12-30T20:43:41.532Z",
   "promotions": [
     {
       "gameTitle": "Puzzle Garage: Bus & Car Jam",
       "packageName": "com.extrudestudio.turntinker",
       "googlePlayURL": "https://play.google.com/store/apps/details?id=com.extrudestudio.turntinker",
-      "amazonStoreURL": "",
+      "amazonStoreURL": "amzn://apps/android?asin=B0HXGB2KJT",
       "iosAppStoreURL": "",
       "creativeId": "puzzle-garage",
       "isActive": true,
