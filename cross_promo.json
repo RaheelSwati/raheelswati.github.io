@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-31T01:27:40.576276+05:00",
+  "updatedAt": "2026-12-31T01:42:10.450138+05:00",
   "promotions": [
     {
       "gameTitle": "Puzzle Garage: Bus & Car Jam",
@@ -13,7 +13,12 @@
       "isAmazonPaid": false,
       "priority": 120,
       "ageRating": 3,
-      "creativeType": "image"
+      "creativeType": "video",
+      "imageURL": "https://raw.githubusercontent.com/RaheelSwati/raheelswati.github.io/main/promo/City-wide.png",
+      "portraitImageURL": "https://raw.githubusercontent.com/RaheelSwati/raheelswati.github.io/main/promo/City-tall.png",
+      "bannerImageURL": "https://raw.githubusercontent.com/RaheelSwati/raheelswati.github.io/main/promo/Beat-the-jam.png",
+      "portraitVideoURL": "https://raw.githubusercontent.com/RaheelSwati/raheelswati.github.io/main/promo/Bus-vertical.mp4",
+      "videoURL": "https://raw.githubusercontent.com/RaheelSwati/raheelswati.github.io/main/promo/portrait.mp4"
     },
     {
       "gameTitle": "Hexa Sort: Island Restore",
